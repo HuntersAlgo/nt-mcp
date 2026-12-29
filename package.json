@@ -1,0 +1,33 @@
+{
+  "name": "huntersalgo-nt-mcp",
+  "version": "1.8.0",
+  "private": true,
+  "description": "MCP server for NinjaTrader 8, talking to the HunterMcpBridge AddOn over loopback.",
+  "type": "module",
+  "bin": {
+    "huntersalgo-nt-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "check": "tsc --noEmit",
+    "smoke": "node dist/smoke.js",
+    "test": "node dist/test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HuntersAlgo/nt-mcp.git"
+  }
+}

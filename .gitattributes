@@ -1,0 +1,4 @@
+# A Node project, not a NinjaScript one. This machine has core.autocrlf on for
+# the NinjaTrader repositories, which would rewrite these files to CRLF on
+# checkout and put a carriage return on the shebang line. Pin LF.
+* text=auto eol=lf
